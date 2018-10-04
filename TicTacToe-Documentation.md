@@ -25,9 +25,14 @@
     - N/A
 
 - **Ouput Information**
-    - N/A
+    - The program will ask for a player to enter a number 
+    - Once a player has enter a number a token will appear on a 2D array grid
+    - It will then ask for the next player to input a number to place a token
 
 - **User Interface Information**
+    - A player will input a number between 1-9 for the *2D array grid*
+    - The number will then act as a token once the player has press a number
+    - User will see **X**,**O** as a token once a number has been press
     - https://media.giphy.com/media/TITLmt0Ub5DVRduk0t/giphy.gif
 
 # II. Design Documentation
