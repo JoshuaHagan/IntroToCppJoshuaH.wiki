@@ -23,9 +23,13 @@
         - N/A
 
     - **Ouput Information:**
-        - N/A
+        - The program will ask if your number greater or less than
+        - It would then print out the number which you are thinking of
+        - If it the number is not right it would keep guessing a random number
 
     - **User Interface Information:**
+        - The player enter <,>,= into the program
+        - If it right the player would enter a  = to end the game
         - https://media.giphy.com/media/47xwZk8L1unJ13o1mC/giphy.gif
 
 # II. Design Documentation
