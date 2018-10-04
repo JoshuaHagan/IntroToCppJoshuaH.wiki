@@ -37,7 +37,8 @@
 
 # II. Design Documentation
   - **System Architecture Description**
-    - N/A
+    - |int Main()|
+      |----------|
 
 # III. Implementation Documentation
 ```c++
