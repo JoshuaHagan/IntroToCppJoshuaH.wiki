@@ -22,7 +22,7 @@
     - **Input Items:**
         - N/A
 
-    - **Ouput Information:**
+    - **Output Information:**
         - The program will ask if your number greater or less than
         - It would then print out the number which you are thinking of
         - If it the number is not right it would keep guessing a random number
