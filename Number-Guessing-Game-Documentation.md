@@ -25,7 +25,7 @@
     - **Output Information:**
         - The program will ask if your number greater or less than
         - It would then print out the number which you are thinking of
-        - If it the number is not right it would keep guessing a random number
+        - If the number is not right it would keep guessing a random number
 
     - **User Interface Information:**
         - The player enter <,>,= into the program
